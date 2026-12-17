@@ -55,7 +55,7 @@ M365 감사 로그에서 먼저 볼 이벤트를 추리는 `m365_audit_triage`, 
 도구를 만들며 들었던 생각, 현장에서 마주친 질문들은 글로도 남기고 있습니다.
 
 - 브런치 — <https://brunch.co.kr/@forenzer>
-- 네이버 블로그 — <https://blog.naver.com/tnalsrla2002>
+- 네이버 블로그 — <https://blog.naver.com/forenzer>
 - 유튜브 — <https://www.youtube.com/@forenzer>
 
 ## English
